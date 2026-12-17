@@ -1,0 +1,15 @@
+<div style="max-width: 600px; padding: 24px; margin: auto; display: flex; flex-direction: column; gap: 24px; align-items: flex-start">
+  <p>ダイアログを開いて、ESC キーを押すと閉じます。</p>
+  <button igxButton="contained" (click)="dialog.open()">Show Dialog</button>
+  <igx-dialog
+    #dialog
+    [closeOnEscape]="true"
+    title="Confirmation"
+    leftButtonLabel="Cancel"
+    (leftButtonSelect)="dialog.close()"
+    rightButtonLabel="OK"
+    (rightButtonSelect)="onDialogOKSelected($event)"
+    message="Are you sure you want to delete the Microsoft_Annual_Report_2015.pdf?"
+  >
+  </igx-dialog>
+</div>
